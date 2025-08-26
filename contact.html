@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adindu Michael • IT Support Portfolio</title>
+  <meta name="description" content="IT Support Specialist portfolio: Zendesk, Salesforce, HubSpot, Jira, Freshdesk and more.">
+  <link rel="icon" href="/assets/img/favicon.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+<header class="bg-white/80 backdrop-blur sticky top-0 z-50 border-b border-gray-100">
+  <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+    <a href="/index.html" class="font-bold text-xl">Adindu Michael</a>
+    <nav class="hidden md:flex items-center gap-6">
+      <a href="/about.html" class="hover:text-gray-900">About</a>
+      <a href="/skills.html" class="hover:text-gray-900">Skills</a>
+      <div class="group relative">
+        <a href="/projects/index.html" class="hover:text-gray-900">Projects</a>
+        <div class="opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto transition absolute mt-2 bg-white shadow-lg rounded-xl p-3 w-72">
+          <a class="block px-3 py-2 rounded hover:bg-gray-50" href="/projects/zendesk.html">Zendesk</a>
+          <a class="block px-3 py-2 rounded hover:bg-gray-50" href="/projects/salesforce.html">Salesforce</a>
+          <a class="block px-3 py-2 rounded hover:bg-gray-50" href="/projects/hubspot.html">HubSpot</a>
+          <a class="block px-3 py-2 rounded hover:bg-gray-50" href="/projects/freshdesk.html">Freshdesk</a>
+          <a class="block px-3 py-2 rounded hover:bg-gray-50" href="/projects/jira.html">Jira Service Management</a>
+        </div>
+      </div>
+      <a href="/contact.html" class="hover:text-gray-900">Contact</a>
+    </nav>
+    <a href="/contact.html" class="md:hidden inline-flex items-center px-3 py-2 text-sm rounded-lg border">Contact</a>
+  </div>
+</header>
+<main class="max-w-6xl mx-auto px-4 py-14">
+  <h1 class="text-3xl font-bold">Contact</h1>
+  <p class="mt-3 text-gray-700">Feel free to reach out for roles, collaborations, or questions.</p>
+
+  <form name="contact" method="POST" data-netlify="true" class="mt-8 grid md:grid-cols-2 gap-6 rounded-2xl border bg-white p-6">
+    <input type="hidden" name="form-name" value="contact">
+    <div>
+      <label class="block text-sm font-medium">Name</label>
+      <input class="input" type="text" name="name" required>
+    </div>
+    <div>
+      <label class="block text-sm font-medium">Email</label>
+      <input class="input" type="email" name="email" required>
+    </div>
+    <div class="md:col-span-2">
+      <label class="block text-sm font-medium">Message</label>
+      <textarea class="input min-h-[120px]" name="message" required></textarea>
+    </div>
+    <div class="md:col-span-2">
+      <button class="btn-primary" type="submit">Send</button>
+    </div>
+  </form>
+</main>
+  <footer class="mt-16 border-t border-gray-200">
+    <div class="max-w-6xl mx-auto px-4 py-10 text-sm text-gray-600 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p>© <span id="year"></span> Adindu Michael • IT Support Specialist</p>
+      <div class="flex gap-4">
+        <a href="mailto:adindumichael@yahoo.com" class="hover:text-gray-900">Email</a>
+        <a href="www.linkedin.com/in/adindu-michael" class="hover:text-gray-900">LinkedIn</a>
+        <a href="https://okennwa2022.github.io/Okennwa2022/" class="hover:text-gray-900">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

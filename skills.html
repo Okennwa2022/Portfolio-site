@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adindu Michael • IT Support Portfolio</title>
+  <meta name="description" content="IT Support Specialist portfolio: Zendesk, Salesforce, HubSpot, Jira, Freshdesk and more.">
+  <link rel="icon" href="/assets/img/favicon.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+<header class="bg-white/80 backdrop-blur sticky top-0 z-50 border-b border-gray-100">
+  <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+    <a href="/index.html" class="font-bold text-xl">Adindu Michael</a>
+    <nav class="hidden md:flex items-center gap-6">
+      <a href="/about.html" class="hover:text-gray-900">About</a>
+      <a href="/skills.html" class="hover:text-gray-900">Skills</a>
+      <div class="group relative">
+        <a href="/projects/index.html" class="hover:text-gray-900">Projects</a>
+        <div class="opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto transition absolute mt-2 bg-white shadow-lg rounded-xl p-3 w-72">
+          <a class="block px-3 py-2 rounded hover:bg-gray-50" href="/projects/zendesk.html">Zendesk</a>
+          <a class="block px-3 py-2 rounded hover:bg-gray-50" href="/projects/salesforce.html">Salesforce</a>
+          <a class="block px-3 py-2 rounded hover:bg-gray-50" href="/projects/hubspot.html">HubSpot</a>
+          <a class="block px-3 py-2 rounded hover:bg-gray-50" href="/projects/freshdesk.html">Freshdesk</a>
+          <a class="block px-3 py-2 rounded hover:bg-gray-50" href="/projects/jira.html">Jira Service Management</a>
+        </div>
+      </div>
+      <a href="/contact.html" class="hover:text-gray-900">Contact</a>
+    </nav>
+    <a href="/contact.html" class="md:hidden inline-flex items-center px-3 py-2 text-sm rounded-lg border">Contact</a>
+  </div>
+</header>
+<main class="max-w-6xl mx-auto px-4 py-14">
+  <h1 class="text-3xl font-bold">Skills & Tools</h1>
+  <div class="mt-8 grid md:grid-cols-3 gap-6">
+    <div class="rounded-2xl border bg-white p-6">
+      <h2 class="font-semibold">Ticketing & CRM</h2>
+      <ul class="mt-3 space-y-1 text-gray-700">
+        <li>Zendesk</li>
+        <li>Salesforce Service Cloud</li>
+        <li>HubSpot Service Hub</li>
+        <li>Freshdesk</li>
+        <li>Jira Service Management</li>
+      </ul>
+    </div>
+    <div class="rounded-2xl border bg-white p-6">
+      <h2 class="font-semibold">IT & Productivity</h2>
+      <ul class="mt-3 space-y-1 text-gray-700">
+        <li>Microsoft 365 / Google Workspace</li>
+        <li>Remote support tools</li>
+        <li>Active Directory (basics)</li>
+        <li>Networking (DNS, DHCP, VLANs basics)</li>
+      </ul>
+    </div>
+    <div class="rounded-2xl border bg-white p-6">
+      <h2 class="font-semibold">Soft Skills</h2>
+      <ul class="mt-3 space-y-1 text-gray-700">
+        <li>Customer communication</li>
+        <li>Documentation & SOPs</li>
+        <li>Incident triage & prioritization</li>
+        <li>Collaboration & escalation</li>
+      </ul>
+    </div>
+  </div>
+</main>
+  <footer class="mt-16 border-t border-gray-200">
+    <div class="max-w-6xl mx-auto px-4 py-10 text-sm text-gray-600 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p>© <span id="year"></span> Adindu Michael • IT Support Specialist</p>
+      <div class="flex gap-4">
+        <a href="mailto:youremail@example.com" class="hover:text-gray-900">Email</a>
+        <a href="https://www.linkedin.com" class="hover:text-gray-900">LinkedIn</a>
+        <a href="https://github.com" class="hover:text-gray-900">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
